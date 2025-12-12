@@ -1,0 +1,17 @@
+{
+  "name": "creditcardsnipets",
+  "version": "1.0.0",
+  "description": "A collection of browser snippets for extracting data from credit card websites.",
+  "main": "CitiUniversalSnipet.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "oldbuild": "terser src/CitiUniversalSnipet.js --compress --mangle --output dist/CitiUniversalSnipet.min.js && node generate-url.js",
+    "build": "node build-bookmarklets.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "terser": "^5.44.1"
+  }
+}
